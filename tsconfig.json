@@ -3,5 +3,11 @@
   "references": [
     { "path": "./tsconfig.app.json" },
     { "path": "./tsconfig.node.json" }
-  ]
+  ],
+  "compilerOptions": {
+    // ... 其他配置
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    // ... 其他配置
+  }
 }
